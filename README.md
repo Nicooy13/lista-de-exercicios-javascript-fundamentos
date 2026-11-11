@@ -1,1 +1,1 @@
-# lista-de-exerc-cios-javascript-fundamentos
+# lista-de-exercicios-javascript-fundamentos
