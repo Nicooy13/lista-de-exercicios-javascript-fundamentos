@@ -23,4 +23,4 @@ if (weekDay === 'terça') {
     console.log(`Você não é elegível ao pagamento de meia-entrada.`);
 }
 
-console.log(`Valor do ingresso: ${ticket}.`);
+console.log(`Valor do ingresso: R$${ticket.toFixed(2)}.`);

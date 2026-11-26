@@ -6,7 +6,7 @@ let installment = Number(prompt(`Insira a parcela do empréstimo:`))
 let maxInstallment = salary * 0.3
 
 if (installment > maxInstallment) {
-    console.log(`Empréstimo negado. A parcela do empréstimo é maior do que 30% do salário. A parcela máxima permitida seria de ${maxInstallment} reais.`);
+    console.log(`Empréstimo negado. A parcela do empréstimo é maior do que 30% do salário. A parcela máxima permitida seria de R$${maxInstallment.toFixed(2)} reais.`);
 } else {
-    console.log(`Empréstimo aprovado. A parcela de ${installment} representa ${(installment / salary) * 100}% do salário.`);
+    console.log(`Empréstimo aprovado. A parcela de R$${installment.toFixed(2)} representa ${(installment / salary) * 100}% do salário.`);
 }

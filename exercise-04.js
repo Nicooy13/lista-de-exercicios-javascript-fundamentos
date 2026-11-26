@@ -27,4 +27,4 @@ change = change % 2
 let coin1 = Math.floor(change/1)
 change = change % 1
 
-console.log(`Para retornar R$${changeOriginal} de troco ao cliente, será necessário utilizar ${bill100} notas de 100, ${bill50} notas de 50, ${bill20} notas de 20, ${bill10} notas de 10, ${bill5} notas de 5, ${bill2} notas de 2, e ${coin1} moedas de 1.`);
+console.log(`Para retornar R$${(changeOriginal).toFixed(2)} de troco ao cliente, será necessário utilizar ${bill100} notas de 100, ${bill50} notas de 50, ${bill20} notas de 20, ${bill10} notas de 10, ${bill5} notas de 5, ${bill2} notas de 2, e ${coin1} moedas de 1.`);
