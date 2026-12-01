@@ -1,10 +1,8 @@
 // 4. Poupança programada. Leia o depósito mensal e a quantidade de meses. 
 // O rendimento é de 0,5% ao mês. Exiba o saldo mês a mês e o total rendido no final.
 
-let monthlyDeposit = 1500
-// let monthlyDeposit = Number(prompt(`Quantos reais são depositados na sua poupança mensalmente?:`))
-let months = 12
-// let months = Number(prompt(`Quantos meses você vai depositar dinheiro na poupança?:`))
+let monthlyDeposit = Number(prompt(`Quantos reais são depositados na sua poupança mensalmente?:`))
+let months = Number(prompt(`Quantos meses você vai depositar dinheiro na poupança?:`))
 let totalDeposited = monthlyDeposit * months
 let totalBalance = 0
 
